@@ -1,0 +1,8 @@
+[project]
+name = "lightning-roulette-odds"
+version = "0.1.0"
+description = "Straight-up RTP and win distribution for Lightning Roulette under stated multiplier assumptions"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+[tool.setuptools]
+packages = ["lightning_odds"]
